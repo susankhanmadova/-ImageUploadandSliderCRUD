@@ -1,0 +1,18 @@
+wwwroot\assets\demo\chart-area-demo.js
+wwwroot\assets\demo\chart-bar-demo.js
+wwwroot\assets\demo\chart-pie-demo.js
+wwwroot\assets\demo\datatables-demo.js
+wwwroot\assets\img\error-404-monochrome.svg
+wwwroot\css\styles.css
+wwwroot\js\datatables-simple-demo.js
+wwwroot\js\scripts.js
+wwwroot\uploads\sliders\Screenshot 2026-05-04 203414.png
+wwwroot\uploads\sliders\HTMLCSSIntro (1)
+C:\Users\Suzi\source\repos\WebApplication9\WebApplication9\wwwroot\assets\demo\chart-area-demo.js
+C:\Users\Suzi\source\repos\WebApplication9\WebApplication9\wwwroot\assets\demo\chart-bar-demo.js
+C:\Users\Suzi\source\repos\WebApplication9\WebApplication9\wwwroot\assets\demo\chart-pie-demo.js
+C:\Users\Suzi\source\repos\WebApplication9\WebApplication9\wwwroot\assets\demo\datatables-demo.js
+C:\Users\Suzi\source\repos\WebApplication9\WebApplication9\wwwroot\assets\img\error-404-monochrome.svg
+C:\Users\Suzi\source\repos\WebApplication9\WebApplication9\wwwroot\css\styles.css
+C:\Users\Suzi\source\repos\WebApplication9\WebApplication9\wwwroot\js\datatables-simple-demo.js
+C:\Users\Suzi\source\repos\WebApplication9\WebApplication9\wwwroot\js\scripts.js
